@@ -1,8 +1,8 @@
 class Kanban < Formula
   desc "Fast, keyboard-driven terminal kanban board"
   homepage "https://github.com/fulsomenko/kanban"
-  url "https://github.com/kanban-rs/kanban/archive/refs/tags/v0.13.1.tar.gz"
-  sha256 "4ec24f908c48872784d2b5de0a26dd669df3020da98afa9c202d4a9110ce6330"
+  url "https://github.com/kanban-rs/kanban/archive/refs/tags/v0.13.2.tar.gz"
+  sha256 "2f8590802ce94171275e9fd7a889462b347823a55d601e77353cc92353935915"
   license "Apache-2.0"
   head "https://github.com/fulsomenko/kanban.git", branch: "develop"
 
